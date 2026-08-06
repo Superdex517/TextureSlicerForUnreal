@@ -1,4 +1,4 @@
-# Texture Slicer For Unreal
+# Texture Slicer For Unreal (5.8)
 
 Texture Slicer For Unreal is an Unreal Engine editor plugin that splits a `Texture2D` sprite sheet into separate UI-friendly `UTexture2D` assets.
 
