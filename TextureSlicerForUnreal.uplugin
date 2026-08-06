@@ -1,0 +1,20 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Texture Slicer For Unreal",
+  "Description": "Splits Texture2D assets into separate UI-friendly Texture2D assets.",
+  "Category": "Editor",
+  "CreatedBy": "MORAI",
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "TextureSlicerForUnrealEditor",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

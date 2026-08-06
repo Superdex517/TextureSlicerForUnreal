@@ -1,0 +1,27 @@
+# Unreal generated files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# IDE and local workspace files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Build and package artifacts
+Build/
+Dist/
+Package/
+*.zip
+*.7z
+
+# OS files
+.DS_Store
+Thumbs.db
