@@ -17,6 +17,10 @@ It is designed for Unreal UI workflows where independent texture assets are easi
 - Can trim transparent pixels
 - Creates independent `UTexture2D` assets for UMG usage
 
+<img width="720" height="555" alt="화면 캡처 2026-08-11 125340" src="https://github.com/user-attachments/assets/423b459f-ecf3-423e-adf1-eceb738a338e" />
+<img width="561" height="675" alt="화면 캡처 2026-08-11 125253" src="https://github.com/user-attachments/assets/79691434-1090-4df1-ba7a-ec38f4bf0c21" />
+
+
 ## Installation
 
 Clone or copy this repository into your Unreal project's `Plugins` folder:
